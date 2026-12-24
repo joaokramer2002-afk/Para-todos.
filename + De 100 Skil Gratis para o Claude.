@@ -1,0 +1,244 @@
+Aqui esta, as melhores Ferramewntas para o Claude. SÃO NO TOTAL MAIS DE 100. 
+Criação de videos-
+Criação de iamgems
+Criação de texto
+Criação de voz
+Criação de pagina de vendas porfissional
+Criação de pesquisar de produtos digital
+Criação de 3d
+Craação de imagems e videos com mairos detalhes
+SÃO MUITAS FERRAMENTAS, ELA AGREGA EM MELHOR TOKEM NO CLAUDE E MUITO OUTRAS COISA EM GERAL. 
+Detalhe. a pasta é só colar na conversar do CLaude e manda ele Extrair tudo.
+
+Crie uma pasta só para todas essas Skil. 
+
+Outra coisa. São todas gratuitas, sem IA PAGAS! 
+--------------------------------------------------------------------------------------
+                 ⏬ Segue ai em baixos todas ⏬
+
+VOZ (gera narração no seu computador, sem IA paga)
+https://github.com/hexgrad/kokoro
+https://github.com/OHF-Voice/piper1-gpl
+https://github.com/idiap/coqui-ai-TTS
+
+ANIMAÇÃO 3D
+https://github.com/blender/blender
+https://github.com/ahujasid/mcp-for-blender
+https://github.com/mrdoob/three.js
+Baixe para a minha pasta de ferramentas os repositórios do GitHub abaixo, um por um, com "git clone --depth 1". Crie uma subpasta para cada área (video, imagem, marketing, programas, colecoes). Só baixe: não instale nada, não rode scripts de instalação e não coloque chave de API em nada sem me perguntar antes. No fim, me diga quais baixaram e quais deram erro.
+
+VÍDEO (skills)
+https://github.com/heygen-com/hyperframes
+https://github.com/remotion-dev/remotion
+https://github.com/Vincentwei1021/video-shotcraft
+https://github.com/remotion-dev/skills
+https://github.com/mromidev/claude-animated-shorts
+https://github.com/doorlessai/explainer-video
+https://github.com/zhuyansen/awesome-claude-video-skills
+https://github.com/haidrrrry/claude-remotion-skill
+https://github.com/AgriciDaniel/claude-shorts
+https://github.com/kunchenguid/reav
+
+VÍDEO (ferramentas)
+https://github.com/yt-dlp/yt-dlp
+https://github.com/openai/whisper
+https://github.com/obsproject/obs-studio
+https://github.com/FFmpeg/FFmpeg
+https://github.com/OpenShot/openshot-qt
+
+IMAGEM
+https://github.com/Comfy-Org/ComfyUI
+https://github.com/penpot/penpot
+https://github.com/upscayl/upscayl
+https://github.com/invoke-ai/InvokeAI
+https://github.com/danielgatis/rembg
+https://github.com/ParthJadhav/app-store-screenshots
+https://github.com/bergside/awesome-design-skills
+https://github.com/artokun/comfyui-mcp
+
+MARKETING (skills)
+https://github.com/blader/humanizer
+https://github.com/coreyhaines31/marketingskills
+https://github.com/AgriciDaniel/claude-seo
+https://github.com/zubair-trabzada/geo-seo-claude
+https://github.com/AgriciDaniel/claude-ads
+https://github.com/Jakeschincariol/founder-skill
+https://github.com/wondelai/skills
+https://github.com/AgriciDaniel/claude-blog
+https://github.com/zubair-trabzada/ai-marketing-claude
+https://github.com/kostja94/marketing-skills
+https://github.com/realkimbarrett/advertising-skills
+https://github.com/CosmoBlk/email-marketing-bible
+
+PROGRAMAS
+https://github.com/n8n-io/n8n
+https://github.com/gitroomhq/postiz-app
+https://github.com/umami-software/umami
+https://github.com/medusajs/medusa
+https://github.com/knadh/listmonk
+https://github.com/mautic/mautic
+
+COLEÇÕES
+https://github.com/anthropics/skills
+https://github.com/ComposioHQ/awesome-claude-skills
+https://github.com/travisvn/awesome-claude-skills
+Ficaram 44 skills e ferramentas grátis de verdade: depois de baixar, funcionam com o seu Claude, sem serviço pago e sem outra IA por trás. Os READMEs foram conferidos procurando chave de API ou serviço pago, e aviso quando há extra pago opcional ou quando pede placa de vídeo forte.
+
+Vídeo: skills para o Claude
+
+HyperFrames (https://github.com/heygen-com/hyperframes): edita e cria vídeo pelo Claude Code. Só o app Studio tem plano pago.
+Remotion (https://github.com/remotion-dev/remotion): faz vídeo com código. Grátis para pessoa física e empresa pequena.
+Video Shotcraft (https://github.com/Vincentwei1021/video-shotcraft): vídeo de produto com cara de cinema.
+Skills do Remotion (https://github.com/remotion-dev/skills): as oficiais.
+Claude Animated Shorts (https://github.com/mromidev/claude-animated-shorts): shorts animados feitos no seu computador.
+Explainer Video (https://github.com/doorlessai/explainer-video): estilo Vox e Kurzgesagt.
+Awesome Claude Video Skills (https://github.com/zhuyansen/awesome-claude-video-skills): lista com 180 repositórios, que você precisa conferir um por um.
+Claude Remotion Skill (https://github.com/haidrrrry/claude-remotion-skill): motion graphics com Remotion.
+Claude Shorts (https://github.com/AgriciDaniel/claude-shorts): corta vídeo longo em shorts com legenda.
+REAV (https://github.com/kunchenguid/reav): desmonta um vídeo viral. A parte com o Gemini é opcional. Poucas estrelas.
+
+Vídeo: ferramentas
+
+yt-dlp (https://github.com/yt-dlp/yt-dlp): baixa vídeo e áudio.
+Whisper (https://github.com/openai/whisper): transcreve fala no seu computador.
+OBS Studio (https://github.com/obsproject/obs-studio): grava a tela e faz live.
+FFmpeg (https://github.com/FFmpeg/FFmpeg): corta, junta e converte vídeo.
+OpenShot (https://github.com/OpenShot/openshot-qt): editor de vídeo.
+
+Imagem
+
+ComfyUI (https://github.com/Comfy-Org/ComfyUI): gera imagem e vídeo no seu computador. Pede placa de vídeo boa.
+Penpot (https://github.com/penpot/penpot): design parecido com o Figma.
+Upscayl (https://github.com/upscayl/upscayl): aumenta a resolução de imagens.
+InvokeAI (https://github.com/invoke-ai/InvokeAI): estúdio de imagem com modelos locais. Pede placa de vídeo boa.
+rembg (https://github.com/danielgatis/rembg): tira o fundo de fotos de produto.
+App Store Screenshots (https://github.com/ParthJadhav/app-store-screenshots): imagens de divulgação de app.
+Awesome Design Skills (https://github.com/bergside/awesome-design-skills): 67 estilos de design.
+ComfyUI MCP (https://github.com/artokun/comfyui-mcp): liga o Claude ao ComfyUI.
+
+Vendas e marketing: skills
+
+Humanizer (https://github.com/blader/humanizer): tira a cara de IA dos textos.
+Marketing Skills (https://github.com/coreyhaines31/marketingskills): copy, conversão e SEO.
+Claude SEO (https://github.com/AgriciDaniel/claude-seo): SEO completo. As extensões pagas são opcionais.
+GEO SEO (https://github.com/zubair-trabzada/geo-seo-claude): faz o site aparecer nas respostas de IA.
+Claude Ads (https://github.com/AgriciDaniel/claude-ads): analisa seus anúncios pelas planilhas que você exporta.
+Founder Skill (https://github.com/Jakeschincariol/founder-skill): testa a ideia de negócio.
+Wondel Skills (https://github.com/wondelai/skills): métodos de livros de marketing.
+Claude Blog (https://github.com/AgriciDaniel/claude-blog): escreve posts de blog.
+AI Marketing Claude (https://github.com/zubair-trabzada/ai-marketing-claude): auditoria, copy e e-mails.
+Marketing Skills (kostja94) (https://github.com/kostja94/marketing-skills): mais de 160 skills.
+Advertising Skills (https://github.com/realkimbarrett/advertising-skills): funis e copy de anúncio. Não indica licença.
+Email Marketing Bible (https://github.com/CosmoBlk/email-marketing-bible): e-mail marketing. Poucas estrelas.
+
+Vendas e marketing: programas (rodam num servidor seu)
+
+n8n (https://github.com/n8n-io/n8n): automações.
+Postiz (https://github.com/gitroomhq/postiz-app): agenda posts. Use sem a parte de IA, que pede chave da OpenAI.
+Umami (https://github.com/umami-software/umami): mede as visitas do site.
+Medusa (https://github.com/medusajs/medusa): loja virtual.
+listmonk (https://github.com/knadh/listmonk): newsletter.
+Mautic (https://github.com/mautic/mautic): automação de marketing.
+
+Coleções
+
+Anthropic Skills (https://github.com/anthropics/skills): as oficiais.
+Awesome Claude Skills (Composio) (https://github.com/ComposioHQ/awesome-claude-skills)
+Awesome Claude Skills (travisvn) (https://github.com/travisvn/awesome-claude-skills)
+
+HyperFrames (https://github.com/heygen-com/hyperframes): edita e cria vídeo com o Claude Code (já guardada).
+Remotion (https://github.com/remotion-dev/remotion): faz vídeo com código. Grátis para pessoa física e empresa pequena.
+Video Shotcraft (https://github.com/Vincentwei1021/video-shotcraft): vídeo de produto com cara de cinema.
+Skills do Remotion (https://github.com/remotion-dev/skills): as oficiais, ensinam o Claude a usar o Remotion.
+Claude Animated Shorts (https://github.com/mromidev/claude-animated-shorts): shorts animados de história.
+Explainer Video (https://github.com/doorlessai/explainer-video): estilo de canais como Vox e Kurzgesagt.
+Awesome Claude Video Skills (https://github.com/zhuyansen/awesome-claude-video-skills): lista com 180 repositórios de vídeo (já guardada).
+Herk Edit Kit (https://github.com/nateherkai/herk-edit-kit): 15 skills para editar reels e Shorts pela transcrição.
+Claude Remotion Skill (https://github.com/haidrrrry/claude-remotion-skill): motion graphics com Remotion.
+Content Skills (https://github.com/blotato/contentskills): roteiro, edição e postagem. Parte pode depender do serviço da Blotato.
+Claude Shorts (https://github.com/AgriciDaniel/claude-shorts): corta vídeo longo em shorts com legenda (já guardada).
+REAV (https://github.com/kunchenguid/reav): desmonta um vídeo viral. Poucas estrelas.
+
+Vídeo: ferramentas
+
+yt-dlp (https://github.com/yt-dlp/yt-dlp): baixa vídeo e áudio (já guardada).
+Whisper (https://github.com/openai/whisper): transcreve fala em texto (já guardada).
+OBS Studio (https://github.com/obsproject/obs-studio): grava a tela e faz live.
+FFmpeg (https://github.com/FFmpeg/FFmpeg): corta, junta e converte vídeo (já guardada).
+OpenShot (https://github.com/OpenShot/openshot-qt): editor de vídeo para o computador.
+
+Imagem
+
+ComfyUI (https://github.com/Comfy-Org/ComfyUI): gera imagem e vídeo no seu computador. Pede placa de vídeo boa.
+Penpot (https://github.com/penpot/penpot): programa de design parecido com o Figma.
+Upscayl (https://github.com/upscayl/upscayl): aumenta a resolução de imagens.
+InvokeAI (https://github.com/invoke-ai/InvokeAI): estúdio de geração de imagem.
+rembg (https://github.com/danielgatis/rembg): tira o fundo de fotos, bom para as fotos das bermudas.
+Garden Skills (https://github.com/ConardLi/garden-skills): web design e geração de imagem.
+App Store Screenshots (https://github.com/ParthJadhav/app-store-screenshots): imagens de divulgação de app.
+Awesome Design Skills (https://github.com/bergside/awesome-design-skills): 67 estilos de design para o Claude.
+Banana Claude (https://github.com/AgriciDaniel/banana-claude): gera imagens com o Gemini, cuja API pode cobrar.
+ComfyUI MCP (https://github.com/artokun/comfyui-mcp): liga o Claude ao ComfyUI.
+
+Vendas e marketing: skills para o Claude
+
+Humanizer (https://github.com/blader/humanizer): tira a cara de IA dos textos (já guardada).
+Marketing Skills (https://github.com/coreyhaines31/marketingskills): copy, conversão e SEO (já guardada).
+Claude SEO (https://github.com/AgriciDaniel/claude-seo): SEO completo do site.
+GEO SEO (https://github.com/zubair-trabzada/geo-seo-claude): faz o site aparecer nas respostas de IA.
+Claude Ads (https://github.com/AgriciDaniel/claude-ads): anúncios no Meta, Google, TikTok e outras.
+Marketing Engineering Skills (https://github.com/Ryze-AI-Adgent/marketing-engineering-skills): 49 skills de anúncios e SEO. Parte usa o serviço da Ryze.
+Social Media Research (https://github.com/ScrapeCreators/social-media-research-skills): acha posts que bombaram. Usa a API da ScrapeCreators.
+Founder Skill (https://github.com/Jakeschincariol/founder-skill): testa a ideia de negócio antes de lançar.
+Wondel Skills (https://github.com/wondelai/skills): métodos de livros de negócio e marketing.
+Claude Blog (https://github.com/AgriciDaniel/claude-blog): posts de blog para o Google e para IAs.
+AI Marketing Claude (https://github.com/zubair-trabzada/ai-marketing-claude): auditoria, copy, e-mails e anúncios.
+Marketing Skills (kostja94) (https://github.com/kostja94/marketing-skills): mais de 160 skills de SEO, redes e anúncios.
+Advertising Skills (https://github.com/realkimbarrett/advertising-skills): funis e copy de anúncio. Não indica licença.
+OpenClaudia Skills (https://github.com/OpenClaudia/openclaudia-skills): 78 skills de marketing.
+Email Marketing Bible (https://github.com/CosmoBlk/email-marketing-bible): e-mail marketing. Poucas estrelas.
+
+Vendas e marketing: programas grátis (rodam num servidor seu)
+
+n8n (https://github.com/n8n-io/n8n): automações entre apps.
+Postiz (https://github.com/gitroomhq/postiz-app): agenda posts nas redes.
+Umami (https://github.com/umami-software/umami): mede as visitas do site.
+Medusa (https://github.com/medusajs/medusa): loja virtual.
+listmonk (https://github.com/knadh/listmonk): envia newsletter.
+Mautic (https://github.com/mautic/mautic): automação de marketing.
+
+Coleções para achar mais
+
+Anthropic Skills (https://github.com/anthropics/skills): as skills oficiais (já guardada).
+Awesome Claude Skills (Composio) (https://github.com/ComposioHQ/awesome-claude-skills): lista grande de skills.
+Awesome Claude Skills (travisvn) (https://github.com/travisvn/awesome-claude-skills): outra lista.
+------------------------------------------------------------------------------------------------------------------------
+Achei no GitHub 9 das 10 skills do @vitooretc. A décima é do curso dele e não tem link público.
+-------------------------------------------------------------------------------------------------------------------------------
+i-have-adhd (https://github.com/ayghri/i-have-adhd): o Claude responde direto, em passos numerados.
+prompt-master (https://github.com/nidhinjs/prompt-master): escreve o prompt certo para outras IAs.
+humanizer (https://github.com/blader/humanizer): tira a cara de IA do texto.
+copywriting (https://github.com/coreyhaines31/marketingskills): vem dentro de um pacote com 53 skills de marketing.
+unslop (https://github.com/heydamir/unslop): dá um design de verdade para site ou app.
+last30days (https://github.com/mvanhorn/last30days-skill): mostra o que estão falando do seu tema nos últimos 30 dias.
+planning-with-files (https://github.com/OthmanAdi/planning-with-files): o Claude anota o plano em arquivos e não se perde.
+mem-search (https://github.com/thedotmack/claude-mem): o Claude lembra do que vocês já fizeram. Faz parte do claude-mem.
+skill-creator (https://github.com/anthropics/skills): a skill oficial da Anthropic que cria skills novas, na pasta skill-creator.
+do-bruto-ao-pronto: edita o vídeo bruto. É do curso dele, sem link público.
+-------------------------------------------------------------------------------------------------------------------------------------
+yt-dlp: yt-dlp/yt-dlp, cerca de 209 mil estrelas. Baixa vídeos da internet.
+Whisper: openai/whisper, cerca de 113 mil. Transforma fala em texto.
+FFmpeg Skill: kajisho5/ffmpeg-skill, cerca de 9,5 mil.
+FFmpeg Skill: ychol-kr/claude-ffmpeg-skill, sem número de estrelas.
+Ghost Editor: kurbaltaev/ghost-editor, 682.
+Claude Shorts: agncidaniel/claude-shorts, 462.
+Three.js Skills: cloudai-x/threejs-skills, cerca de 4,3 mil.
+Three.js Skills: impertio-studio/threejs-claude-skill-package, 31.
+Motion Skills: iart-ai/motion-skills, cerca de 2 mil.
+Motion Skills: Barty-Bart/motion-graphics, cerca de 1,4 mil.
+Motion Skills: mattypark/Motion-graphics-skill, 99.
+MotionClone: LPengYang/MotionClone, 545.
+MotionClone: Bujiazi/MotionClone, 525.
+HyperFrames: heygen-com/hyperframes, cerca de 88 mil.
+Awesome Skills: zhuyansen/awesome-claude-video-skills, uma lista
+-------------------------------------------------------------------------------------------------------------
